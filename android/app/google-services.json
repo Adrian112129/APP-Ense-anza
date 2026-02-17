@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "939898240054",
+    "project_id": "aplicacioneducativa-2b13d",
+    "storage_bucket": "aplicacioneducativa-2b13d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939898240054:android:7e8eb8cd859d687db12c97",
+        "android_client_info": {
+          "package_name": "com.example.bilingueapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "939898240054-s7617dpkq6t64n437bou6c8lhvonlken.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqeE1gjBeTFdtB51S0Xy4XkxEYXXUGiHM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "939898240054-s7617dpkq6t64n437bou6c8lhvonlken.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "939898240054-k58q6mvop2q8q56dhk65cfqgbr5ragmu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bilingueapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
